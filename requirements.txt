@@ -1,0 +1,9 @@
+numpy
+pillow
+psutil
+pyobjc-framework-Quartz
+pyobjc-framework-Cocoa
+pyobjc-framework-Vision
+# PaddleOCR backend (optional — Apple Vision script needs neither):
+paddleocr
+paddlepaddle

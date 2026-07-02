@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# models / data / artifacts (ship via Releases, HF, or git-lfs)
+*.onnx
+*.mlpackage/
+*.npy
+*.zip
